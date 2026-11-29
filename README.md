@@ -5,6 +5,7 @@ This project is a custom frontend web application created on request, inspired b
 ## Project Overview & My Contribution
 - **Custom Result Portal:** Built the interactive result search and transcript generator from scratch using vanilla JavaScript, supporting both **Final Result** summaries and detailed **Semester-wise Academic Transcripts** across 28+ academic programs without a backend database.
 - **UI Replication & Navigation:** Recreated the main landing page (featuring scroll animations, dynamic counters, and responsive mega-menus) while linking secondary navigation items directly to the university's existing pages.
+- **AI-Assisted Development & Customization:** Leveraged AI tools to generate foundational code snippets and logic, which I then thoroughly customized, debugged, and tailored to fit the exact design and functional requirements.
 
 ## Live Demo
 Check out the live prototype here: (https://fahad-al-fahim.github.io/university-result-portal)

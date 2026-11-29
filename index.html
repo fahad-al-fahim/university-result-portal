@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The People's University of Bangladesh</title>
+    <!-- Link CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Link Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link FavIcon -->
+    <link
+      rel="shortcut icon"
+      href="data:image/jpeg;base64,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"
+      type="image/x-icon"
+    />
+    <!-- Link CSS -->
+    <link
+      rel="stylesheet"
+      href="People's University Assets/CSS/people's university.css"
+    />
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="top-bar">
+        <div class="social-links">
+          <a href="https://www.facebook.com/pub.ac.bd"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="https://www.youtube.com/c/ThePeoplesUniversityofBangladesh/"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/school/the-people's-university-of-bangladesh/"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+        </div>
+        <nav class="top-nav">
+          <a href="https://www.pub.ac.bd/notice-board/">NOTICE BOARD</a>
+          <a href="https://pub-app.com/pis/">PIS</a>
+          <a href="https://pub-app.com/students/index.php"
+            >STUDENT INFORMATION</a
+          >
+          <a href="result.html" target="_blank">RESULTS</a>
+          <a href="https://pub-app.com/pis_acc/pis_acc/accounts/Login.php"
+            >STUDENT PORTAL</a
+          >
+          <a href="https://www.pub.ac.bd/contact-us/">CONTACT US</a>
+        </nav>
+      </div>
+
+      <div class="main-nav">
+        <div class="logo">
+          <a href=""
+            ><img
+              src="People's University Assets\images\homepage img\PUB-New-Logo.webp"
+              alt="PUB Logo"
+          /></a>
+        </div>
+        <nav class="menu">
+          <ul>
+            <li class="dropdown">
+              <a href="#">ABOUT US <i class="fas fa-chevron-down"></i></a>
+              <div class="mega-menu">
+                <div class="menu-column">
+                  <h3>HISTORICAL OUTLINE</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="https://www.pub.ac.bd/pub-at-a-glance/"
+                        ><i class="fa-solid fa-angle-right"></i> Univeresity at
+                        a Glance</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menu-column">
+                  <h3>UNIVERSITY LEADERSHIP</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="https://www.pub.ac.bd/chancellor/"
+                        ><i class="fa-solid fa-angle-right"></i> Chancellor</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/chairman/"
+                        ><i class="fa-solid fa-angle-right"></i> Chairman
+                        Message</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/vc/"
+                        ><i class="fa-solid fa-angle-right"></i>
+                        Vice-Chancellor</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/administration-directory/"
+                        ><i class="fa-solid fa-angle-right"></i> Administration
+                        Directory</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="menu-column">
+                  <h3>GOVERNING BODIES</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="https://www.pub.ac.bd/members/founder-members/"
+                        ><i class="fa-solid fa-angle-right"></i> Founder
+                        Members</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/bot/"
+                        ><i class="fa-solid fa-angle-right"></i> Board of
+                        Trustees</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.pub.ac.bd/members/board-of-governors/"
+                        ><i class="fa-solid fa-angle-right"></i> Academic
+                        Council</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.pub.ac.bd/members/late-founder-members/"
+                        ><i class="fa-solid fa-angle-right"></i> Late Founder
+                        Members</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/members/syndicate/"
+                        ><i class="fa-solid fa-angle-right"></i> Syndicate
+                        Members</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/members/academic-council/"
+                        ><i class="fa-solid fa-angle-right"></i> Academic
+                        Council</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.pub.ac.bd/members/finance-committee/"
+                        ><i class="fa-solid fa-angle-right"></i> Finance
+                        Committee</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="dropdown">
+              <a href="#">ADMISSIONS <i class="fas fa-chevron-down"></i></a>
+              <div class="mega-menu">
+                <div class="menu-column">
+                  <h3>Admission Information’s</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Admission</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Admission
+                        Contact</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Programs</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Apply Online</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menu-column">
+                  <h3>Fees and Funding</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> Tuition Fees</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> Scholarships</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li class="dropdown">
+              <a href="#">PROGRAMS <i class="fas fa-chevron-down"></i></a>
+              <div class="mega-menu">
+                <div class="menu-column">
+                  <h3>Graduate Programs</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MBA
+                        (Regular)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MBA
+                        (Executive)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MBA (For BBA
+                        DegreeHolders)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA in English
+                        (Preli)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA in English
+                        (ELT)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA in English
+                        (Final)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA in Islamic
+                        Studies (Preli)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA in Islamic
+                        Studies (Final)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MSS in
+                        Sociology & Social Work</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> LL.M</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MA In Islamic
+                        History & Culture (Final)</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> MSS in
+                        Political Science (Final)</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menu-column">
+                  <h3>Undergraduate Programs</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BBA</a
+                      >
+                    </li>
+
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BSc in CSE</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BSc in THM
+                        (Tourism & Hospitality Management)</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BSC in Textile
+                        Engineering</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BA (Hons) in
+                        English</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BA (Hons) in
+                        Islamic Studies</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BSS (Hons) in
+                        Sociology & Social Work</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> LL.B</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BA (Hons) in
+                        Islamic History & Culture</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> BSS (Hons) in
+                        Political Science</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li class="dropdown">
+              <a href="#">ACADEMICS <i class="fas fa-chevron-down"></i></a>
+              <div class="mega-menu">
+                <div class="menu-column">
+                  <h3>STUDENTS FACILITIES</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Library
+                        Facilities</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Other
+                        facilities</a
+                      >
+                    </li>
+                    <li>
+                      <a href=""
+                        ><i class="fa-solid fa-angle-right"></i> Internships</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menu-column">
+                  <h3>FACULTY DICRECTORY</h3>
+                  <br />
+                  <ul>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-solid fa-angle-right"></i> Faculty
+                        Members</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <br />
+          <h3 class="name">The People's University of Bangladesh</h3>
+
+          <div class="mobile-only-footer">
+            <div class="mobile-top-nav">
+              <a href="https://www.pub.ac.bd/notice-board/"
+                ><i class="fa-solid fa-angle-right"></i> NOTICE BOARD</a
+              >
+              <a href="https://pub-app.com/pis/"
+                ><i class="fa-solid fa-angle-right"></i> PIS</a
+              >
+              <a href="https://pub-app.com/students/index.php"
+                ><i class="fa-solid fa-angle-right"></i> STUDENT INFORMATION</a
+              >
+              <a href="result.html" target="_blank"
+                ><i class="fa-solid fa-angle-right"></i> RESULTS</a
+              >
+              <a href="https://pub-app.com/pis_acc/pis_acc/accounts/Login.php"
+                ><i class="fa-solid fa-angle-right"></i> STUDENT PORTAL</a
+              >
+              <a href="https://www.pub.ac.bd/contact-us/"
+                ><i class="fa-solid fa-angle-right"></i> CONTACT US</a
+              >
+            </div>
+            <div class="mobile-socials">
+              <a href="https://www.facebook.com/pub.ac.bd"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/c/ThePeoplesUniversityofBangladesh/"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/school/the-people's-university-of-bangladesh/"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </nav>
+
+        <a href="https://www.pub.ac.bd/apply-now/" class="apply-btn"
+          ><i class="far fa-edit"></i> APPLY ONLINE</a
+        >
+        <div class="hamburger" onclick="toggleMobileMenu()" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+    <!-- Header Section Ends-->
+
+    <!-- Banner Section -->
+    <section class="banner">
+      <div class="banner-content">
+        <div class="admission-text">
+          <h2>ADMISSION OPEN</h2>
+          <h1 class="spring-text">SPRING 2026</h1>
+        </div>
+      </div>
+    </section>
+    <!-- Banner Section Ends-->
+
+    <!-- Main Part  -->
+    <main>
+      <!-- Section 01 -->
+      <section class="quick-links">
+        <div class="link-card">
+          <a href="https://www.pub.ac.bd/admission/"
+            ><i class="fas fa-file-alt"></i> Admission</a
+          >
+        </div>
+        <div class="link-card">
+          <a href="https://www.pub.ac.bd/programs/"
+            ><i class="fas fa-book"></i> Programs</a
+          >
+        </div>
+        <div class="link-card">
+          <a href="https://www.pub.ac.bd/tuition-fees/"
+            ><i class="fas fa-money-bill-wave"></i> Tuition Fees</a
+          >
+        </div>
+        <div class="link-card">
+          <a href="https://www.pub.ac.bd/faq/"
+            ><i class="fas fa-question-circle"></i> FAQ</a
+          >
+        </div>
+      </section>
+      <!-- Section 01 Ends-->
+
+      <!-- Section 02 -->
+      <section class="about-section">
+        <div class="container">
+          <div class="about-media">
+            <div class="image-wrapper">
+              <img
+                src="People's University Assets\images\homepage img\Video-BG.webp"
+                alt="Students"
+              />
+              <div class="play-button">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <h2>The People's University Of Bangladesh</h2>
+            <p>
+              The People's University of Bangladesh (PUB) was established on
+              14th May, 1996 as a private university under the Private
+              University Act 1992, with a vision to enhance the opportunities
+              for higher education in Bangladesh. The University Grants
+              Commission (UGC) of Bangladesh has approved its curriculum.
+            </p>
+
+            <div class="stats">
+              <div class="stat-item">
+                <h3 class="counter" data-target="25" data-duration="4000">0</h3>
+                <p>Programs</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="10000" data-duration="4000">
+                  0
+                </h3>
+                <p>Alumni</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="50" data-duration="4000">0</h3>
+                <p>Research</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 02 Ends-->
+
+      <!-- Section 03 -->
+      <section class="info-section">
+        <div class="container">
+          <div class="events-container">
+            <div class="section-title">
+              <h3>Events</h3>
+              <span class="title-line"></span>
+            </div>
+
+            <div class="events-grid">
+              <div class="event-card">
+                <img
+                  src="People's University Assets\images\homepage img\rsz_1orientation_of_political_science.jpg"
+                  alt="Orientation"
+                />
+                <div class="event-desc">
+                  <a
+                    href="https://www.pub.ac.bd/orientation-program-of-political-science/"
+                    >Orientation Program of Political Science</a
+                  >
+                </div>
+              </div>
+              <div class="event-card">
+                <img
+                  src="People's University Assets\images\homepage img\rsz_2.jpg"
+                  alt="Textile Engineering"
+                />
+                <div class="event-desc">
+                  <a href="https://www.pub.ac.bd/textileenggorientation/"
+                    >Orientation Program of Textile Engineering Department</a
+                  >
+                </div>
+              </div>
+              <div class="event-card">
+                <img
+                  src="People's University Assets\images\homepage img\Celebration-of-nIternational-Women-Day-2025-at-PUB.jpg"
+                  alt="Women Day"
+                />
+                <div class="event-desc">
+                  <a
+                    href="https://www.pub.ac.bd/celebration-of-international-women-day-2025-at-pub/"
+                    >Celebration of International Women Day 2025 at PUB</a
+                  >
+                </div>
+              </div>
+            </div>
+            <a href="https://www.pub.ac.bd/events/" class="view-btn shadow-btn"
+              >View All Events</a
+            >
+          </div>
+
+          <div class="notice-container">
+            <div class="section-title">
+              <h3>Notice Board</h3>
+              <span class="title-line"></span>
+            </div>
+
+            <div class="notice-list">
+              <div class="notice-item">
+                <div class="date-box">
+                  <span class="day">02</span>
+                  <span class="month">FEB</span>
+                </div>
+                <div class="notice-text">
+                  <a href="https://www.pub.ac.bd/holiday-notice/"
+                    >Holiday Notice</a
+                  >
+                </div>
+              </div>
+              <div class="notice-item">
+                <div class="date-box">
+                  <span class="day">01</span>
+                  <span class="month">FEB</span>
+                </div>
+                <div class="notice-text">
+                  <a
+                    href="https://www.pub.ac.bd/midterm-exam-notice-spring-2026-for-both-semester-and-trimester/"
+                    >MidTerm Exam Notice Spring 2026 (for both Semester and
+                    Trimester)</a
+                  >
+                  <br />
+                  <span class="views"><i class="far fa-eye"></i> Views: 2</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div class="date-box">
+                  <span class="day">07</span>
+                  <span class="month">JAN</span>
+                </div>
+                <div class="notice-text">
+                  <a
+                    href="https://www.pub.ac.bd/retake-and-improvement-exam-notice-summer-2025/"
+                    >Retake and Improvement Exam Notice Summer 2025</a
+                  >
+                  <br />
+                  <span class="views"><i class="far fa-eye"></i> Views: 6</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="https://www.pub.ac.bd/notice-board/"
+              class="view-btn shadow-btn"
+              >View Notice Board</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- Section 03 Ends-->
+
+      <!-- Section 04 -->
+      <section class="why-choose-pub">
+        <div class="why-container">
+          <div class="why-content">
+            <div class="why-header">
+              <span class="dash"></span>
+              <h2>Why <strong>Choose PUB</strong> ??</h2>
+            </div>
+
+            <div class="features-grid">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-briefcase"></i></div>
+                <div class="feature-text">
+                  <h3>Career</h3>
+                  <p>Launch your career with our guidance and resources.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-users"></i></div>
+                <div class="feature-text">
+                  <h3>Clubs</h3>
+                  <p>
+                    Discover extracurricular passions and join like-minded
+                    groups on campus.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                <div class="feature-text">
+                  <h3>Library</h3>
+                  <p>
+                    Access knowledge and resources for academic success in our
+                    university library.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-microscope"></i>
+                </div>
+                <div class="feature-text">
+                  <h3>Lab</h3>
+                  <p>
+                    Explore, Experiment, Innovate: A space for scientific
+                    research and discovery.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-image">
+            <img
+              src="People's University Assets\images\homepage img\PUB-Building.webp"
+              alt="PUB Building"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Section 04 Ends-->
+
+      <!-- Section 05 -->
+      <section class="messages-section">
+        <div class="message-title">
+          <h3>Message From Us</h3>
+          <span class="title-underline"></span>
+        </div>
+
+        <div class="message-container">
+          <div class="message-card">
+            <div class="card-left">
+              <img
+                src="People's University Assets\images\homepage img\Mostafa-Kama.jpg"
+                alt="Mr. Mostafa Kamal"
+              />
+              <h4>Mr. Mostafa Kamal</h4>
+              <p class="designation">
+                Chairman, BOT<br />The People's University of Bangladesh
+              </p>
+            </div>
+            <div class="card-right">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>
+                PUB congratulations on taking the first step towards achieving
+                your dreams. You have worked hard to make it this far and we are
+                thrilled to have you join our prestigious university. Your
+                unique talents and dedication are precisely what will enrich our
+                vibrant academic community.
+              </p>
+            </div>
+          </div>
+
+          <div class="message-card">
+            <div class="card-left">
+              <img
+                src="People's University Assets\images\homepage img\Dr.Minhaz-Uddin-Ahmed.jpg"
+                alt="Dr. Minhaj Uddin Ahmed"
+              />
+              <h4>Dr. Minhaj Uddin Ahmed</h4>
+              <p class="designation">
+                Vice Chairman, BOT<br />The People's University of Bangladesh
+              </p>
+            </div>
+            <div class="card-right">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>
+                PUB is moving in the current world towards digital development
+                to achieve the Millennium Development Goals (MDG). And it is
+                admitted that science and technology, especially digital
+                connectivity and data-driven innovation, are the primary engine
+                for bridging this divide and ensuring inclusive growth across
+                all sectors.
+              </p>
+            </div>
+          </div>
+
+          <div class="message-card">
+            <div class="card-left">
+              <img
+                src="People's University Assets\images\homepage img\NazmulHasan-300x300.jpg"
+                alt="Mr. Muhammad Nazmul Hasan"
+              />
+              <h4>Mr. Muhammad Nazmul Hasan</h4>
+              <p class="designation">
+                Member Secretary, BOT<br />The People's University of Bangladesh
+              </p>
+            </div>
+            <div class="card-right">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>
+                The People's University of Bangladesh (PUB) over the last 28
+                years has gained a distinctive image and recognition among the
+                competitive private sector providers of quality higher education
+                by consistently delivering market-relevant academic programs and
+                fostering innovative research.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 05 Ends-->
+    </main>
+    <!-- Main Part Ends-->
+
+    <!-- Footer Section -->
+    <footer class="detailed-footer">
+      <div class="footer-overlay">
+        <div class="f-container">
+          <div class="f-column">
+            <h3>CONTACT US</h3>
+            <div class="contact-box">
+              <div class="c-item">
+                <a href="https://www.pub.ac.bd/tel:01766621386"
+                  ><i class="fas fa-phone-alt"></i> 01675050501</a
+                >
+              </div>
+              <div class="c-item">
+                <a href="https://www.pub.ac.bd/tel:01685227772"
+                  ><i class="fas fa-phone-alt"></i> 01675050502</a
+                >
+              </div>
+              <div class="c-item">
+                <a href="mailto:info@pub.ac.bd"
+                  ><i class="fas fa-envelope"></i> info@pub.ac.bd</a
+                >
+              </div>
+            </div>
+            <div class="f-social">
+              <a href="https://www.facebook.com/pub.ac.bd"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/c/ThePeoplesUniversityofBangladesh/"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/school/the-people's-university-of-bangladesh/"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="f-column">
+            <h3>OUR LOCATION</h3>
+            <div class="loc-item">
+              <h4 class="cyan-text">Permenant Campus</h4>
+              <p>Sristigar, Shibpur, Narsingdi</p>
+            </div>
+            <div class="loc-item">
+              <h4 class="cyan-text">
+                Jatrabari Campus & Department Of Textile Engineering:
+              </h4>
+              <p>
+                3/2, 87, B.N.S. Center, Sector - 07, Uttara, Dhaka-1230,
+                Bangladesh
+              </p>
+            </div>
+          </div>
+
+          <div class="f-column">
+            <h3>WEBSITE TRAFFIC</h3>
+            <div class="map-widget">
+              <img
+                src="People's University Assets\images\homepage img\bg-w_265-cl_ffffff.png"
+                alt="Traffic Map"
+              />
+            </div>
+          </div>
+
+          <div class="f-column">
+            <h3>VISIT US</h3>
+            <div class="google-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.638703906167!2d90.36776847511544!3d23.7602599786636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf55d402303d%3A0x4d1a4d3fa2302169!2sThe%20People&#39;s%20University%20of%20Bangladesh!5e0!3m2!1sen!2sus!4v1770046345868!5m2!1sen!2sus"
+                width="250"
+                height="150"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-note">
+          <p>
+            While regularly updated, information may occasionally require
+            clarification. Please contact us if needed.
+          </p>
+        </div>
+      </div>
+
+      <div class="copyright-bar">
+        <p>Copyright © 2025 The People's University of Bangladesh</p>
+      </div>
+    </footer>
+    <!-- Footer Section Ends -->
+
+    <!-- Link JavaScript -->
+    <script src="People's University Assets/JS/people's university.js"></script>
+  </body>
+</html>

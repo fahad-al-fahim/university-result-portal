@@ -7,7 +7,7 @@ This project is a custom frontend web application created on request, inspired b
 - **UI Replication & Navigation:** Recreated the main landing page (featuring scroll animations, dynamic counters, and responsive mega-menus) while linking secondary navigation items directly to the university's existing pages.
 
 ## Live Demo
-Check out the live prototype here: https://github.io
+Check out the live prototype here: (https://fahad-al-fahim.github.io/university-result-portal)
 
 ## How to Test the Result Portal
 Since this is a frontend-only prototype using structured JavaScript data, you can test the result lookup using the following sample credentials:

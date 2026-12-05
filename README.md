@@ -39,7 +39,7 @@ Because this prototype runs completely on the frontend with sample JSON-like obj
 - **Responsive Layout:** Adapts the search form and transcript sheet across desktop, tablet, and mobile screens.
 
 ## Technologies Used
-- **HTML5**[cite: 3]
+- **HTML5**
 - **CSS3** (Flexbox, Media Queries, Print-friendly styling)
 - **JavaScript (ES6+)** (Array lookup, template literals, DOM rendering)
 ## Disclaimer
